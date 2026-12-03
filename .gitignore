@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+build_test
+build_test.exe
+logs/
+__pycache__/
+*.pyc
